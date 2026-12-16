@@ -6,3 +6,5 @@ pyarrow
 huggingface_hub
 python-dotenv
 openpyxl
+matplotlib
+seaborn
