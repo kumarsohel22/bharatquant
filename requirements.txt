@@ -8,3 +8,8 @@ python-dotenv
 openpyxl
 matplotlib
 seaborn
+plotly
+scipy
+nbformat>=4.2.0
+statsmodels
+scikit-learn
